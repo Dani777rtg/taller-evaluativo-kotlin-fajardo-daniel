@@ -1,0 +1,14 @@
+Cupón aplicado: ENVIOGRATIS
+Subtotal: 180000
+Descuento: 0
+Envío: 0
+TOTAL: 180000
+--- Mismo pedido sin cupón (cupon = null) ---
+Subtotal: 180000
+Descuento: 0
+Envío: 0
+TOTAL: 180000
+--- Checkpoints ---
+Envío base con 100.000: 12000
+Envío con cupón null y 100.000: 12000
+Descuento premium sobre 180.000: 18000

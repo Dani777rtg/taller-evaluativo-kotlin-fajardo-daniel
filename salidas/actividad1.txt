@@ -1,0 +1,4 @@
+Ana Gómez tiene 21 años y un IMC de 22.14
+Categoría: Normal
+Prueba 17.0 -> Bajo peso
+Prueba 31.0 -> Obesidad
